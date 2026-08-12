@@ -1,0 +1,40 @@
+feature,mean_abs_shap,domain
+pct_black,0.01562418495149777,population
+exemption_strictness,0.00420290390656398,exemption policy
+uninsured_rate,0.003546488803401949,SES
+pct_hispanic,0.002500804239600938,population
+pct_white_nonhispanic,0.0008893158115316547,population
+pct_under5,0.0007993081115604332,population
+gop_share_2024,0.000781468233232845,political context
+gop_swing_2020_2024,0.0007278979069538403,political context
+median_hh_income,0.000724476145745952,SES
+uninsured_under19,0.0007125691403985537,SES
+child_poverty_under5,0.0006604839743879986,SES
+gop_share_2020,0.000598043797946387,political context
+gop_swing_2016_2020,0.0005535658079571777,political context
+rural_health_clinics_per_100k,0.00046207006482047833,healthcare access
+poverty_rate,0.0003778871142034159,SES
+nurse_practitioner_per_10k,0.0003613948940199971,healthcare access
+gop_share_2016,0.00034269755491115564,political context
+hospital_beds_per_1000,0.00027514308502418934,healthcare access
+pcp_per_10k,0.00025095078099022795,healthcare access
+saipe_poverty_pct,0.0002221883700123012,SES
+popn_density_per_mi2,0.00020844592682385863,rural/urban
+total_population,0.0001927466628499334,population
+pct_bachelor_or_higher,0.00016801039211831586,SES
+pediatrician_per_10k,0.0001482887690223264,healthcare access
+child_poverty_rate,0.00014292438998392585,SES
+hpsa_mental_health,5.5152353826473535e-05,healthcare access
+urban_influence_code,5.5151051951699406e-05,rural/urban
+typ_manufacturing_dependent,4.5103699928656935e-05,county type
+typ_retirement_destination,4.2579463911004385e-05,county type
+typ_low_education,3.600186532050119e-05,county type
+hpsa_dental,3.236063097387014e-05,healthcare access
+hpsa_primary_care,3.168395986329384e-05,healthcare access
+typ_low_employment,2.8773221267062663e-05,county type
+rural_urban_code,2.1014883881441206e-05,rural/urban
+typ_econ_dependent,2.027740427854689e-05,county type
+typ_high_poverty,1.951499032856692e-05,county type
+typ_farming_dependent,5.266355244701822e-06,county type
+typ_population_loss,4.993308383755708e-06,county type
+typ_persistent_poverty,0.0,county type
